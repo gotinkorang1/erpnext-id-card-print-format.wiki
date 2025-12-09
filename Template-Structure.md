@@ -1,0 +1,3 @@
+# Template Structure
+
+This page explains the HTML and CSS files...
