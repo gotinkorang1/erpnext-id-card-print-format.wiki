@@ -1,0 +1,3 @@
+# Customization Guide
+
+How to edit colors, layout, QR codes...
